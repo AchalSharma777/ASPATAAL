@@ -43,14 +43,14 @@ export function LandingPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="animate-fade-in-up">
               <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur px-4 py-2 rounded-full mb-6 border border-amber-200">
-                <HeartPulse size={16} className="text-amber-500" />
-                <span className="text-sm font-medium text-gray-700">Real-time healthcare access</span>
+                <HeartPulse size={16} className="text-amber-500 dark:!bg-purple-500" />
+                <span className="text-sm font-medium text-gray-700 dark:!text-gray-700">Real-time healthcare access</span>
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
                 Find the right doctor. <br />
                 <span className="bg-gradient-to-r from-amber-500 to-yellow-500 bg-clip-text text-transparent">Book in 15 minutes.</span>
               </h1>
-              <p className="text-lg text-gray-600 mb-8 max-w-lg leading-relaxed">
+              <p className="text-lg text-gray-600 mb-8 max-w-lg leading-relaxed dark:!text-gray-700">
                 Compare hospitals and clinics near you. See real-time bed availability, equipment quality, and doctor schedules. Book an instant slot with a countdown timer to your appointment.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -122,8 +122,8 @@ export function LandingPage() {
       <section className="py-20 bg-gradient-to-b from-white to-amber-50/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">How ASPATAAL Works</h2>
-            <p className="text-gray-500 max-w-xl mx-auto">Three simple steps from finding a doctor to sitting in the consultation room.</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3 dark:!text-purple-500">How ASPATAAL Works</h2>
+            <p className="text-gray-500 max-w-xl mx-auto dark:!text-gray-700">Three simple steps from finding a doctor to sitting in the consultation room.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <StepCard

@@ -62,26 +62,107 @@
   }
 }
 
+/* ===== DARK MODE: Neutral backgrounds ===== */
 .dark [class~="bg-white"] { background-color: #18181b !important; }
 .dark [class~="bg-gray-50"] { background-color: #09090b !important; }
 .dark [class~="bg-gray-100"] { background-color: #27272a !important; }
+.dark [class~="bg-gray-200"] { background-color: #3f3f46 !important; }
+
+/* ===== DARK MODE: Light tinted backgrounds → translucent dark tints ===== */
+.dark [class~="bg-amber-50"] { background-color: rgb(109 40 217 / 0.12) !important; }
+.dark [class~="bg-amber-100"] { background-color: rgb(109 40 217 / 0.20) !important; }
+.dark [class~="bg-amber-200"] { background-color: rgb(109 40 217 / 0.25) !important; }
+.dark [class~="bg-red-50"] { background-color: rgb(220 38 38 / 0.15) !important; }
+.dark [class~="bg-green-50"] { background-color: rgb(34 197 94 / 0.15) !important; }
+.dark [class~="bg-green-100"] { background-color: rgb(34 197 94 / 0.20) !important; }
+.dark [class~="bg-sky-50"] { background-color: rgb(59 130 246 / 0.15) !important; }
+.dark [class~="bg-sky-100"] { background-color: rgb(59 130 246 / 0.20) !important; }
+.dark [class~="bg-orange-50"] { background-color: rgb(249 115 22 / 0.15) !important; }
+.dark [class~="bg-emerald-50"] { background-color: rgb(16 185 129 / 0.15) !important; }
+
+/* ===== DARK MODE: Dark backgrounds → adjusted opacity ===== */
+.dark [class~="bg-red-900"] { background-color: rgb(127 29 29 / 0.35) !important; }
+.dark [class~="bg-green-900"] { background-color: rgb(20 83 45 / 0.35) !important; }
+.dark [class~="bg-amber-900"] { background-color: rgb(109 40 217 / 0.20) !important; }
+.dark [class~="bg-sky-900"] { background-color: rgb(30 58 138 / 0.35) !important; }
+
+/* ===== DARK MODE: Solid accent backgrounds keep full opacity ===== */
+.dark [class~="bg-amber-400"] { background-color: #7c3aed !important; }
+.dark [class~="bg-green-400"] { background-color: #22c55e !important; }
+.dark [class~="bg-green-500"] { background-color: #16a34a !important; }
+.dark [class~="bg-red-400"] { background-color: #ef4444 !important; }
+.dark [class~="bg-red-500"] { background-color: #dc2626 !important; }
+
+/* ===== DARK MODE: Neutral text → light zinc ===== */
 .dark [class~="text-gray-900"] { color: #f4f4f5 !important; }
 .dark [class~="text-gray-700"] { color: #e4e4e7 !important; }
 .dark [class~="text-gray-600"] { color: #d4d4d8 !important; }
 .dark [class~="text-gray-500"] { color: #a1a1aa !important; }
 .dark [class~="text-gray-400"] { color: #a1a1aa !important; }
+.dark [class~="text-gray-300"] { color: #d4d4d8 !important; }
+.dark [class~="text-gray-200"] { color: #e4e4e7 !important; }
+.dark [class~="text-gray-100"] { color: #f4f4f5 !important; }
+
+/* ===== DARK MODE: Amber → purple ===== */
+.dark [class~="text-amber-300"] { color: #ddd6fe !important; }
+.dark [class~="text-amber-400"] { color: #c4b5fd !important; }
+.dark [class~="text-amber-500"] { color: #c4b5fd !important; }
+.dark [class~="text-amber-600"] { color: #c4b5fd !important; }
+.dark [class~="text-amber-700"] { color: #ddd6fe !important; }
+.dark [class~="text-amber-800"] { color: #ddd6fe !important; }
+
+/* ===== DARK MODE: Red → light red ===== */
+.dark [class~="text-red-400"] { color: #fca5a5 !important; }
+.dark [class~="text-red-500"] { color: #fca5a5 !important; }
+.dark [class~="text-red-600"] { color: #fca5a5 !important; }
+
+/* ===== DARK MODE: Green → light green ===== */
+.dark [class~="text-green-400"] { color: #86efac !important; }
+.dark [class~="text-green-500"] { color: #86efac !important; }
+.dark [class~="text-green-600"] { color: #86efac !important; }
+.dark [class~="text-green-700"] { color: #86efac !important; }
+
+/* ===== DARK MODE: Sky → light blue ===== */
+.dark [class~="text-sky-400"] { color: #93c5fd !important; }
+.dark [class~="text-sky-500"] { color: #93c5fd !important; }
+.dark [class~="text-sky-600"] { color: #93c5fd !important; }
+.dark [class~="text-sky-700"] { color: #93c5fd !important; }
+
+/* ===== DARK MODE: Other accent text ===== */
+.dark [class~="text-orange-700"] { color: #fdba74 !important; }
+.dark [class~="text-emerald-700"] { color: #6ee7b7 !important; }
+
+/* ===== DARK MODE: Borders ===== */
+.dark [class~="border-gray-50"] { border-color: #27272a !important; }
 .dark [class~="border-gray-100"],
 .dark [class~="border-gray-200"] { border-color: #3f3f46 !important; }
-.dark [class~="border-gray-50"] { border-color: #27272a !important; }
-.dark [class*="text-amber-"] { color: #c4b5fd !important; }
-.dark [class*="bg-amber-"] { background-color: rgb(109 40 217 / 0.16) !important; }
-.dark [class*="border-amber-"] { border-color: rgb(167 139 250 / 0.4) !important; }
+.dark [class~="border-gray-300"] { border-color: #52525b !important; }
+
+/* ===== DARK MODE: Form inputs ===== */
+.dark input,
+.dark textarea,
+.dark select { color: #f4f4f5 !important; }
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus { border-color: #8b5cf6 !important; }
+.dark select option { background-color: #18181b !important; color: #f4f4f5 !important; }
+
+/* ===== DARK MODE: Amber → purple gradient vars ===== */
 .dark [class*="from-amber-"] {
   --tw-gradient-from: #6d28d9 var(--tw-gradient-from-position) !important;
   --tw-gradient-to: rgb(109 40 217 / 0) var(--tw-gradient-to-position) !important;
 }
 .dark [class*="to-yellow-"] { --tw-gradient-to: #7c3aed var(--tw-gradient-to-position) !important; }
+.dark [class*="border-amber-"] { border-color: rgb(167 139 250 / 0.4) !important; }
 .dark [class*="ring-amber-"] { --tw-ring-color: #8b5cf6 !important; }
+
+/* ===== DARK MODE: Auth page input backgrounds ===== */
+.dark form input[type="text"],
+.dark form input[type="email"],
+.dark form input[type="password"],
+.dark form input[type="tel"] {
+  background-color: #374151 !important;
+}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
