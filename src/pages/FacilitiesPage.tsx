@@ -77,7 +77,7 @@ export function FacilitiesPage() {
                 placeholder="Search by name, city, or specialty..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-200 focus:border-amber-400 focus:ring-2 focus:ring-amber-100 outline-none text-sm"
+                className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-200 focus:border-amber-400 focus:ring-2 focus:ring-amber-100 outline-none text-sm dark:!bg-gray-700"
               />
             </div>
             <div className="flex items-center gap-2">

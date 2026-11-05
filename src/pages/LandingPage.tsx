@@ -119,7 +119,7 @@ export function LandingPage() {
       </section>
 
       {/* How it works */}
-      <section className="py-20 bg-gradient-to-b from-white to-amber-50/50">
+      <section id="how-it-works" className="py-20 bg-gradient-to-b from-white to-amber-50/50 scroll-mt-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3 dark:!text-purple-500">How ASPATAAL Works</h2>

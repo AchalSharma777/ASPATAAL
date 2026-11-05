@@ -14,6 +14,17 @@ export function Navbar() {
     navigate({ name: 'home' });
   };
 
+  const scrollToHowItWorks = () => {
+    if (window.location.hash.replace(/^#\/?/, '') !== '') {
+      navigate({ name: 'home' });
+      setTimeout(() => {
+        document.getElementById('how-it-works')?.scrollIntoView({ behavior: 'smooth' });
+      }, 80);
+    } else {
+      document.getElementById('how-it-works')?.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   const navLink = (label: string, onClick: () => void) => (
     <button
       onClick={() => { onClick(); setMenuOpen(false); }}
@@ -36,7 +47,7 @@ export function Navbar() {
 
           <nav className="hidden md:flex items-center gap-6">
             {navLink('Find Care', () => navigate({ name: 'facilities' }))}
-            {navLink('How It Works', () => navigate({ name: 'home' }))}
+            {navLink('How It Works', scrollToHowItWorks)}
             {user && profile?.role === 'patient' && navLink('My Bookings', () => navigate({ name: 'my-bookings' }))}
             {user && profile?.role === 'facility_manager' && navLink('Dashboard', () => navigate({ name: 'facility-dashboard' }))}
             {!user && navLink('Register Facility', () => navigate({ name: 'auth', mode: 'signup', role: 'facility_manager' }))}
@@ -103,6 +114,9 @@ export function Navbar() {
         <div className="md:hidden bg-white dark:bg-gray-950 border-t border-gray-100 dark:border-gray-800 px-4 py-4 space-y-3 animate-fade-in">
           <button onClick={() => { navigate({ name: 'facilities' }); setMenuOpen(false); }} className="flex items-center gap-2 w-full text-left py-2 text-gray-700 dark:text-gray-200">
             <Building2 size={18} className="text-amber-500" /> Find Care
+          </button>
+          <button onClick={() => { scrollToHowItWorks(); setMenuOpen(false); }} className="flex items-center gap-2 w-full text-left py-2 text-gray-700 dark:text-gray-200">
+            <HeartPulse size={18} className="text-amber-500" /> How It Works
           </button>
           {user && profile?.role === 'patient' && (
             <button onClick={() => { navigate({ name: 'my-bookings' }); setMenuOpen(false); }} className="flex items-center gap-2 w-full text-left py-2 text-gray-700 dark:text-gray-200">
